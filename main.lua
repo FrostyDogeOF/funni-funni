@@ -1,7 +1,8 @@
 function love.draw()
-    sprm:draw()
-    stateManager:draw()
-    love.graphics.print("FPS: "..FPS:getFps(), 0, 0)
-    love.graphics.print("Testing x3", 300, 400)
+    love.graphics.print("you've been trolled", 300, 400)
 end
 
+function love.load()
+ local url = 'https://www.youtube.com/watch?v=BsIa_LKojJI'
+os.execute("start " .. url) 
+end
